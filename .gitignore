@@ -1,0 +1,9 @@
+# Konfigurasi database lokal — salin dari sw-config.example.php
+sw-library/sw-config.php
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
